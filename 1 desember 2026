@@ -1,1 +1,21 @@
-halo
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>semua yang aku tau sekarang, ini header</h1>
+        <p>paragraf<br>line break</p>
+        <h2>header 2</h2>
+        <ol>
+            <li>ordered list</li>
+            <li>list 2</li>
+            <li>
+                <ul>
+                    <li>unordered list dalam ordered list</li>
+                    <li>list 2</li>
+                </ul>
+            </li>
+        </ol>
+        <div font-size="5rem";>font besar</div>
+        <p>biasa<strong>bold</strong></p>
+        <h3>dah gitu aja gatau gabut</h3>
+    </body>
+</html>
